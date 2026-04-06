@@ -1,0 +1,21 @@
+services:
+  redis:
+    image: redis:alpine
+    container_name: roulette-redis
+    ports:
+      - "6379:6379"
+    restart: always
+
+  roulette-api:
+    build:
+      context: .
+      dockerfile: RouletteAPI.API/Dockerfile
+    container_name: roulette-api
+    ports:
+      - "8080:80"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__Redis=redis:6379
+    depends_on:
+      - redis
+    restart: always

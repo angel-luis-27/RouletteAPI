@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RouletteAPI.Domain", "RouletteAPI.Domain\RouletteAPI.Domain.csproj", "{29D1B418-1F58-47F8-8236-BE51690D2B63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RouletteAPI.Application", "RouletteAPI.Application\RouletteAPI.Application.csproj", "{598BE9AD-1432-42F5-8A8A-4898CD1BC89B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RouletteAPI.Infrastructure", "RouletteAPI.Infrastructure\RouletteAPI.Infrastructure.csproj", "{6922C13C-2583-4604-8C1F-526AED0CD2DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RouletteAPI.API", "RouletteAPI.API\RouletteAPI.API.csproj", "{A29EA275-C8D0-4E51-9323-49C746CDC5D1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29D1B418-1F58-47F8-8236-BE51690D2B63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29D1B418-1F58-47F8-8236-BE51690D2B63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29D1B418-1F58-47F8-8236-BE51690D2B63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29D1B418-1F58-47F8-8236-BE51690D2B63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{598BE9AD-1432-42F5-8A8A-4898CD1BC89B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{598BE9AD-1432-42F5-8A8A-4898CD1BC89B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{598BE9AD-1432-42F5-8A8A-4898CD1BC89B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{598BE9AD-1432-42F5-8A8A-4898CD1BC89B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6922C13C-2583-4604-8C1F-526AED0CD2DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6922C13C-2583-4604-8C1F-526AED0CD2DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6922C13C-2583-4604-8C1F-526AED0CD2DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6922C13C-2583-4604-8C1F-526AED0CD2DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A29EA275-C8D0-4E51-9323-49C746CDC5D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A29EA275-C8D0-4E51-9323-49C746CDC5D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A29EA275-C8D0-4E51-9323-49C746CDC5D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A29EA275-C8D0-4E51-9323-49C746CDC5D1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69393FB8-0350-45B2-AF39-A61D3A10D4AA}
+	EndGlobalSection
+EndGlobal

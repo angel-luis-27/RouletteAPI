@@ -1,0 +1,10 @@
+﻿## Ignorar archivos de Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+## Ignorar archivos de Docker
+.env
+*.log
